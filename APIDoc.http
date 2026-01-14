@@ -1,0 +1,57 @@
+
+POST http://127.0.0.1:8000/add/
+Content-Type: application/json
+
+{
+    "num1" : 100,
+    "num2" : 200
+}
+
+### Multiply view
+
+POST http://127.0.0.1:8000/multiply/
+Content-Type: application/json
+
+{
+    "num1" : 20,
+    "num2" : 100
+}
+
+### subtract view
+
+POST http://127.0.0.1:8000/subtract/
+Content-Type: application/json
+
+{
+    "num1" : 1000,
+    "num2" : 500
+}
+
+### division view
+
+POST http://127.0.0.1:8000/division/
+Content-Type: application/json
+
+{
+    "num1" : 1000,
+    "num2" : 10
+}
+
+### cube
+
+POST http://127.0.0.1:8000/cube/
+Content-Type: application/json
+
+{
+    "num" : 20,
+    "cube" : 3
+}
+
+### Factorial
+
+POST http://127.0.0.1:8000/factorial/
+Content-Type: application/json
+
+{
+    "num" : 5
+}
